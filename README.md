@@ -1,8 +1,8 @@
-# Healthcare Agency Azure Infrastructure
+# Azure Infrastructure
 
-An Azure environment for a fictional home health agency, built around HIPAA Security Rule safeguards. It's hands-on practice for the AZ-104 Azure Administrator exam.
+The Azure environment that hosts my projects: software portfolio apps, data pipelines and machine learning models. It's defined as code with Bicep and deployed through GitHub Actions.
 
-> **Note:** HIPAA-aligned, not HIPAA-compliant. All names and data are fictional. No real PHI.
+The foundation is built hands-on while studying for the AZ-104 Azure Administrator exam.
 
 ## What's Covered
 
